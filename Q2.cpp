@@ -72,10 +72,11 @@ public:
 int main() {
     Cache* lru = new LRUCache(2);
     lru->put(1, 10);
-    lru->put(2, 20);
     cout << "Get 1: " << lru->get(1) << endl; 
+    lru->put(2, 20);
+    cout << "Get 2: " << lru->get(2) << endl;
     lru->put(3, 30); 
-    cout << "Get 2: " << lru->get(2) << endl; 
+    cout << "Get 3: " << lru->get(3) << endl; 
     
     delete lru; 
     return 0;
